@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "640857209240",
+    "firebase_url": "https://smart-thermal-sock-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "smart-thermal-sock",
+    "storage_bucket": "smart-thermal-sock.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640857209240:android:fd00366a4c97c74fdfd3ed",
+        "android_client_info": {
+          "package_name": "com.smartthermalsock.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGLzUjVrcc_e0d1fQYpALcZjm8_TPTL-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
